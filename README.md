@@ -76,8 +76,7 @@ Machine-learning focused cybersecurity project designed to identify and analyze 
   <b>Fundamentals → Data Structures → Algorithms → Advanced Problem Solving</b>
 </p>
 
-**Covered:**
-
+**Covered:**  
 **Arrays & Strings • Linked Lists • Stacks • Queues • Recursion • Backtracking • Trees • BST • Heaps • Tries • Graphs • Greedy • Dynamic Programming • Advanced DSA**
 
 ---
@@ -85,42 +84,7 @@ Machine-learning focused cybersecurity project designed to identify and analyze 
 ## 🛠️ Languages and Tools
 
 <p align="center">
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit Learn" width="45" height="45"></a>
-  &nbsp;
-  <a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="45" height="45"></a>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prathamthakur215-gif&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies">
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=prathamthakur215-gif&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathamthakur215-gif&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,git,linux,mysql,tensorflow" alt="Languages and Tools">
 </p>
 
 ---
@@ -133,6 +97,18 @@ Machine-learning focused cybersecurity project designed to identify and analyze 
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathamthakur215-gif/prathamthakur215-gif/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathamthakur215-gif/prathamthakur215-gif/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/prathamthakur215-gif/prathamthakur215-gif/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+---
+
 ## 📈 Contribution Activity
 
 <p align="center">
@@ -141,27 +117,14 @@ Machine-learning focused cybersecurity project designed to identify and analyze 
 
 ---
 
-## 📦 GitHub Overview
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/prathamthakur215-gif?style=for-the-badge&logo=github&label=Followers" alt="Followers">
-  <img src="https://img.shields.io/github/stars/prathamthakur215-gif?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20Stars" alt="Total Stars">
-</p>
-
-<p align="center">
-  <i>Repositories, commits, stars, contributions and language statistics update automatically through GitHub.</i>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pratham-thakur-193053377" target="_blank">
+  <a href="https://www.linkedin.com/in/pratham-thakur-193053377">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="50">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/prathamthakur215-gif" target="_blank">
+  <a href="https://github.com/prathamthakur215-gif">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="40" width="50">
   </a>
 </p>
